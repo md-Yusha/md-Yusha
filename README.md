@@ -14,7 +14,7 @@ I enjoy working where AI meets real-world engineering — designing systems, und
 
 Currently building **Buildex**, an AI-powered development environment designed to make developers understand what they build.
 
-[LinkedIn](https://linkedin.com/in/md-yusha0001) · [GitHub](https://github.com/md-Yusha)
+[LinkedIn](https://linkedin.com/in/md-yusha0001) · [GitHub](https://github.com/md-Yusha) · [Portfolio](https://yusha.me)
 
 ---
 
@@ -287,7 +287,7 @@ Leading a student technical community focused on practical AI/ML learning and co
 
 ### Let's build something meaningful.
 
-[GitHub](https://github.com/md-Yusha) · [LinkedIn](https://linkedin.com/in/md-yusha0001)
+[GitHub](https://github.com/md-Yusha) · [LinkedIn](https://linkedin.com/in/md-yusha0001) · [Portfolio](https://yusha.me)
 
 <sub>Understand deeply. Engineer thoughtfully. Build continuously.</sub>
 
