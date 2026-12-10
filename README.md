@@ -1,173 +1,294 @@
 # Mohammad Yusha
 
-### Applied AI Engineer · Full-Stack Developer · Builder
+<p align="left">
+  <img src="https://img.shields.io/badge/APPLIED_AI-ENGINEERING-a3ff6f?style=flat-square&labelColor=111111" />
+  <img src="https://img.shields.io/badge/FULL_STACK-DEVELOPMENT-111111?style=flat-square&color=8b9cff" />
+  <img src="https://img.shields.io/badge/BUILDING-BUILDEX-111111?style=flat-square&color=ffb86b" />
+</p>
 
-I build software that makes complex things easier to understand, automate, and use.
+### I build systems, not just software.
 
-Currently exploring the intersection of **Applied AI, intelligent systems, and full-stack engineering** — turning ideas into working products, from the underlying infrastructure to the user-facing experience.
+Applied AI Engineer focused on intelligent developer tools, AI infrastructure, and full-stack product engineering.
 
-[Portfolio](https://yusha.me) · [LinkedIn](https://linkedin.com/in/md-yusha0001) · [GitHub](https://github.com/md-Yusha)
+I enjoy working where AI meets real-world engineering — designing systems, understanding architectures, and building products that solve actual problems.
 
----
+Currently building **Buildex**, an AI-powered development environment designed to make developers understand what they build.
 
-## 01 / What I work on
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**01 — Applied AI**
-
-Building systems that retrieve, reason, and work with information.
-
-- Retrieval-Augmented Generation
-- LLM applications & AI agents
-- LangChain & LangGraph
-- Computer Vision
-- Model evaluation
-
-</td>
-<td width="50%" valign="top">
-
-**02 — Product Engineering**
-
-Taking ideas from architecture to deployment.
-
-- Full-stack web applications
-- iOS & Android applications
-- Backend architecture & APIs
-- Database design
-- Cloud infrastructure & deployment
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**03 — Automation**
-
-Making workflows more intelligent and efficient.
-
-- Multi-agent workflows
-- Process automation
-- API integrations
-- Intelligent tooling
-
-</td>
-<td width="50%" valign="top">
-
-**04 — Developer Experience**
-
-Exploring how developers learn and build software.
-
-- AI-powered developer tools
-- IDE extensions
-- Code understanding
-- Interactive learning systems
-
-</td>
-</tr>
-</table>
+[LinkedIn](https://linkedin.com/in/md-yusha0001) · [GitHub](https://github.com/md-Yusha)
 
 ---
 
-## 02 / Selected work
+# 01 — FEATURED PROJECT
 
-A few things I've built, worked on, or helped bring to life.
+<div align="center">
 
-### BUILDEx — AI-assisted development environment
+<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0d1117&text=BUILDEX&fontColor=a3ff6f&fontSize=64&fontAlignY=43&desc=AI%20THAT%20HELPS%20YOU%20BUILD%2C%20NOT%20COPY.&descColor=ffffff&descSize=13&descAlignY=68" width="100%" />
 
-**First Prize · Computer Science Stream · MVJ Project Expo 2026**
+### An AI-native development environment.
 
-An AI-powered development environment designed to help developers understand code rather than blindly generate it.
+**Not another code generator. A development environment built around understanding.**
 
-- Context-aware coding assistance
-- Code explanations and guided learning
-- Debugging with file and line-level context
-- Interactive doubt-solving
+</div>
 
-`React` `AI` `Developer Tools` `VS Code`
+Buildex started with a simple observation:
 
-### Zelton Livings — Rental platform
+AI has made generating code incredibly easy, but generating code and understanding software are two very different things.
 
-A rental-focused application built for a real-world client, covering the product experience and backend infrastructure.
+Most AI coding tools focus on producing the final output. Buildex takes a different approach — helping developers understand the problem, the code, the reasoning, and the process behind building software.
 
-- Cross-platform mobile application
-- Django-powered backend
-- API and database architecture
-- Payment and payout integration
+The goal is to turn AI from a code generator into an actual development mentor.
 
-`React Native` `Expo` `Django` `Azure`
+<details>
+<summary><b>01. The philosophy behind Buildex</b></summary>
 
-### ACM Dallas — Web platform
+- Don't blindly generate entire applications.
+- Help developers understand what they are writing.
+- Explain concepts in the context of their actual project.
+- Make debugging an opportunity to learn.
+- Guide users through development rather than replacing their thinking.
 
-Contributed to the development of a web presence for the ACM Dallas community.
+Buildex is designed particularly around students and developers who want to become independent problem solvers.
 
-- Modern web architecture
-- Content management integration
-- Responsive frontend experience
+</details>
 
-`Next.js` `Sanity`
+## What we've engineered
 
-### RAG Lab — Learning through implementation
+### 01 / Context-aware AI development
 
-Building Retrieval-Augmented Generation systems from scratch, with an emphasis on understanding each component rather than treating frameworks as black boxes.
+An AI assistant integrated into the development environment, designed to understand the developer's working context.
 
-- Document ingestion and parsing
-- Chunking and embedding
-- Vector retrieval
-- LLM integration
-- Retrieval and response evaluation
+- IDE-aware conversations.
+- Contextual assistance based on project files.
+- Code explanations and guided implementation.
+- Assistance that considers the developer's current code rather than treating every question independently.
 
-`Python` `LangChain` `Groq` `Vector Search`
+### 02 / Advanced RAG-based indexing
+
+<sub>RECENTLY IMPLEMENTED — A major step towards better contextual intelligence.</sub>
+
+One of the most important recent additions to Buildex is an advanced Retrieval-Augmented Generation indexing system.
+
+A general-purpose LLM doesn't automatically understand an entire software project. Without relevant context, its guidance can be generic, disconnected, or inaccurate.
+
+We introduced advanced RAG-based indexing to provide the AI agent with more relevant project context.
+
+The system is designed to:
+
+- Index project information for contextual retrieval.
+- Retrieve relevant information instead of relying entirely on the immediate conversation.
+- Give the agent better visibility into the student's project.
+- Ground explanations and guidance in the actual development context.
+- Help the agent provide clearer, more relevant step-by-step assistance.
+
+The objective is simple: **the agent should understand what the student is building before telling them how to build it.**
+
+### 03 / Interactive doubt-solving
+
+Developers can select specific portions of code and ask questions about them.
+
+- Understand selected code.
+- Break down unfamiliar logic.
+- Ask questions without leaving the development workflow.
+- Get explanations connected to the surrounding context.
+
+### 04 / Contextual debugging
+
+Debugging should explain the problem, not just provide a replacement.
+
+Buildex incorporates contextual debugging workflows using information such as file and line references.
+
+- Identify problematic code.
+- Understand why something is failing.
+- Receive explanations of potential issues.
+- Learn how to approach the correction.
+
+### 05 / Code-state awareness
+
+The development experience is designed around the actual state of the user's code.
+
+Rather than treating every interaction as an isolated prompt, Buildex aims to maintain relevant development context throughout the workflow.
+
+### 06 / Guided development workflow
+
+Instead of simply handing over a complete solution, Buildex breaks down development into understandable steps.
+
+The focus is on:
+
+- Understanding the requirement.
+- Exploring the implementation.
+- Learning the underlying concepts.
+- Building incrementally.
+- Understanding the final result.
 
 ---
 
-## 03 / My technical toolkit
+## Under the hood
 
-| Area | Technologies |
+Buildex is not just an AI chat interface placed inside an editor. It involves the IDE, AI integration, contextual indexing, backend infrastructure, and deployment automation working together.
+
+### Engineering architecture
+
+```mermaid
+flowchart TD
+    A["Developer"] --> B["Buildex IDE"]
+    B --> C["AI Interaction Layer"]
+    B --> D["Project Context"]
+    D --> E["Advanced RAG Indexing"]
+    E --> F["Context Retrieval"]
+    C --> G["AI Agent"]
+    F --> G
+    G --> H["Contextual Guidance"]
+    G --> I["Code Explanation"]
+    G --> J["Debugging Assistance"]
+    H --> B
+    I --> B
+    J --> B
+
+    style A fill:#202b24,stroke:#a3ff6f,color:#fff
+    style G fill:#24382b,stroke:#a3ff6f,color:#fff
+    style E fill:#24382b,stroke:#a3ff6f,color:#fff
+```
+
+### CI/CD & AWS infrastructure
+
+We also engineered an automated CI/CD pipeline for Buildex.
+
+The deployment workflow uses **AWS Lambda functions** to orchestrate automation, alongside integrated AWS services.
+
+This moves Buildex beyond a locally running prototype towards a product with a proper deployment and release infrastructure.
+
+Key engineering focus:
+
+- AWS Lambda-powered automation.
+- Integrated AWS service infrastructure.
+- Automated CI/CD workflows.
+- Deployment and release pipeline engineering.
+
+---
+
+## Technology stack
+
+| Layer | Technologies |
 |---|---|
-| Languages | Python, C, C++, Java, JavaScript, TypeScript, SQL, Go |
-| AI / ML | Scikit-learn, Pandas, NumPy, Computer Vision, LangChain |
-| AI Systems | RAG, LangGraph, LLM APIs, AI Agents |
-| Frontend | React, Next.js, Vite, Tailwind CSS |
-| Backend | Django, FastAPI, Express.js |
-| Mobile | React Native, Expo |
-| Databases | PostgreSQL, MongoDB, SQLite, Firebase |
-| Infrastructure | Linux, Nginx, Gunicorn, Azure, Git |
+| IDE foundation | VS Code OSS |
+| Frontend | React |
+| AI integration | LLM APIs, Pollinations API |
+| Context engineering | Advanced RAG, indexing, retrieval |
+| Cloud & automation | AWS Lambda, AWS services |
+| Systems engineering | Rust *(ongoing migration)* |
+
+The architecture and implementation are evolving as we move towards the next release.
 
 ---
 
-## 04 / Beyond the code
+## What's next?
 
-**President — Tensor Club, MVJCE**
+<sub>IN DEVELOPMENT — THE NEXT PHASE OF BUILDEX</sub>
 
-Leading a student technical community focused on practical AI/ML learning, collaborative development, and technical events.
+### A complete migration to Rust
+
+We are currently working towards moving Buildex completely to Rust.
+
+This is a major engineering transition, with the goal of building a more efficient, cohesive, and production-ready foundation.
+
+### Open Beta
+
+The next major milestone is taking Buildex beyond internal development and opening it up to developers and students.
+
+The aim is to put the product in the hands of actual users, collect feedback, improve the development experience, and iterate towards a stable release.
+
+**Current direction:**
+
+`Advanced RAG` → `Rust Migration` → `Open Beta` → `Public Release`
+
+---
+
+<div align="center">
+
+**Buildex — AI That Helps You Build, Not Copy.**
+
+*First Prize · Computer Science Stream · MVJ Project Expo 2026*
+
+</div>
+
+---
+
+# 02 — OTHER ENGINEERING WORK
+
+### Applied AI & Intelligent Systems
+
+Exploring practical applications of machine learning, retrieval systems, LLMs, and agentic workflows.
+
+- RAG pipelines and document intelligence.
+- LLM-powered applications.
+- AI agents and multi-agent architectures.
+- Computer vision and machine learning.
+
+### Full-Stack & Mobile Engineering
+
+Building complete products, from frontend experiences to backend infrastructure.
+
+- React, Next.js and Vite.
+- Django, FastAPI and Express.
+- React Native and Expo.
+- PostgreSQL, MongoDB and Firebase.
+- Linux, Nginx, Gunicorn and cloud deployment.
+
+---
+
+# 03 — TECHNICAL TOOLKIT
+
+| Domain | Stack |
+|---|---|
+| Languages | Python · C · C++ · Java · JavaScript · TypeScript · Go · SQL |
+| AI / ML | Scikit-learn · NumPy · Pandas · Computer Vision |
+| LLM Engineering | RAG · LangChain · LangGraph · LLM APIs |
+| Frontend | React · Next.js · Vite · Tailwind CSS |
+| Backend | Django · FastAPI · Express.js |
+| Mobile | React Native · Expo |
+| Databases | PostgreSQL · MongoDB · SQLite · Firebase |
+| Cloud / DevOps | AWS · Azure · Linux · Nginx · Gunicorn |
+| Tools | Git · GitHub · Figma · VS Code |
+
+---
+
+# 04 — LEADERSHIP & COMMUNITY
+
+### President — Tensor Club, MVJCE
+
+Leading a student technical community focused on practical AI/ML learning and collaborative engineering.
 
 - Organizing technical workshops and hands-on sessions.
-- Mentoring students exploring AI and software development.
-- Encouraging project-based learning and hackathon participation.
-
-I believe the best way to learn technology is to build something with it — and understand why it works.
-
----
-
-## 05 / Currently exploring
-
-`01` Building practical RAG systems and understanding retrieval evaluation.
-
-`02` Multi-agent architectures and agentic workflows.
-
-`03` AI-powered developer experiences and intelligent IDEs.
-
-`04` Building scalable applications with integrated AI infrastructure.
+- Encouraging project-based learning.
+- Exploring agentic AI, multi-agent systems, and machine learning.
+- Helping students move from theoretical knowledge to working implementations.
 
 ---
 
-## 06 / Find me around the internet
+# 05 — CURRENTLY BUILDING
+
+```text
+[01] BUILDEX
+     Advanced RAG · Rust migration · Open Beta
+
+[02] AI ENGINEERING
+     Retrieval systems · Agentic workflows · LLM applications
+
+[03] PRODUCT ENGINEERING
+     Full-stack applications · Mobile · Cloud infrastructure
+
+[04] DEVELOPER EXPERIENCE
+     Intelligent tools · Code understanding · Guided learning
+```
+
+---
+
+<div align="center">
+
+### Let's build something meaningful.
 
 [GitHub](https://github.com/md-Yusha) · [LinkedIn](https://linkedin.com/in/md-yusha0001)
 
----
+<sub>Understand deeply. Engineer thoughtfully. Build continuously.</sub>
 
-<sub>Designed around a simple principle: understand the system, build the product, make it useful.</sub>
+</div>
