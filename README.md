@@ -1,100 +1,173 @@
-<h1 align="center">👋 Hey, I’m Mohammad Yusha</h1>
+# Mohammad Yusha
 
-<p align="center">
-AI & Full-Stack Developer • Designer • Innovator  
-<br>
-Vice President – Tensor Club, MVJ College of Engineering  
-</p>
+### Applied AI Engineer · Full-Stack Developer · Builder
 
----
+I build software that makes complex things easier to understand, automate, and use.
 
-Welcome to my space! I’m an **AI & Full-Stack Developer**, **designer**, and **tech builder** passionate about creating intelligent systems and futuristic digital experiences — from smart websites and mobile apps to AI-powered hardware.
+Currently exploring the intersection of **Applied AI, intelligent systems, and full-stack engineering** — turning ideas into working products, from the underlying infrastructure to the user-facing experience.
+
+[Portfolio](https://yusha.me) · [LinkedIn](https://linkedin.com/in/md-yusha0001) · [GitHub](https://github.com/md-Yusha)
 
 ---
 
-## 🌟 About Me  
-- 🤖 **AI Innovator** — Building next-gen solutions like **CrisisConnect**, **BlockHealth Lite**, and **Ghiblify**, merging creativity with intelligence.  
-- 💻 **Full-Stack Developer** — Developed and deployed **websites and mobile apps** for both **iOS and Android**, earning **₹2,00,000+** through freelance projects by my **5th semester**.  
-- 🧭 **AI + Hardware Explorer** — Currently working on an **Automatic Navigation Robot** that uses AI to guide visitors around my college campus.  
-- 🎨 **Creative Designer** — **Winner of the IISc Logo Design Competition**, securing **1st place out of 700+ participants** and a **₹20,000 cash prize**.  
-- 🧠 **Leader & Speaker** — **Vice President of the Tensor Club**, where I’ve **hosted 2 technical events** — one as a **main speaker**, and another as the **technical organizer**.  
-- 🌙 **Muslim Student** — Guided by faith, purpose, and innovation-driven values.  
+## 01 / What I work on
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01 — Applied AI**
+
+Building systems that retrieve, reason, and work with information.
+
+- Retrieval-Augmented Generation
+- LLM applications & AI agents
+- LangChain & LangGraph
+- Computer Vision
+- Model evaluation
+
+</td>
+<td width="50%" valign="top">
+
+**02 — Product Engineering**
+
+Taking ideas from architecture to deployment.
+
+- Full-stack web applications
+- iOS & Android applications
+- Backend architecture & APIs
+- Database design
+- Cloud infrastructure & deployment
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03 — Automation**
+
+Making workflows more intelligent and efficient.
+
+- Multi-agent workflows
+- Process automation
+- API integrations
+- Intelligent tooling
+
+</td>
+<td width="50%" valign="top">
+
+**04 — Developer Experience**
+
+Exploring how developers learn and build software.
+
+- AI-powered developer tools
+- IDE extensions
+- Code understanding
+- Interactive learning systems
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛠️ Tech Stack  
+## 02 / Selected work
 
-**Programming Languages:**  
-C, C++, Java, Python, JavaScript, Go
+A few things I've built, worked on, or helped bring to life.
 
-**Frontend:**  
-React, Vite, Tailwind CSS, React Native, Expo  
+### BUILDEx — AI-assisted development environment
 
-**Backend:**  
-Django, Node.js, Express.js, Firebase, MySQL, SQLite, Postgres
+**First Prize · Computer Science Stream · MVJ Project Expo 2026**
 
-**AI/ML & Blockchain:**  
-LangChain, OpenCV, NumPy, Pandas, Hyperledger Fabric, Web3, Thirdweb  
+An AI-powered development environment designed to help developers understand code rather than blindly generate it.
 
-**Deployment & DevOps:**  
-Gunicorn, Nginx, Docker  
+- Context-aware coding assistance
+- Code explanations and guided learning
+- Debugging with file and line-level context
+- Interactive doubt-solving
 
-**Design & Tools:**  
-Figma, Canva, VS Code, GitHub, n8n, Three.js, Adobe Cloud applications
+`React` `AI` `Developer Tools` `VS Code`
 
----
+### Zelton Livings — Rental platform
 
-## 💼 Real-World Projects  
+A rental-focused application built for a real-world client, covering the product experience and backend infrastructure.
 
-### 🌐 **Websites**
-- **[TereneConstructions.com](https://tereneconstructions.com)** – Corporate site for a construction company.  
-- **[Wiis.in](https://wiis.in)** – Business portfolio and services platform.  
-- **[JprPublicSchool.com](https://jprpublicschool.com)** – Full-stack school management system with student dashboard & fee module.  
-- **[Zelton.in](https://zelton.in)** – Real estate & rental service platform with admin dashboard.  
+- Cross-platform mobile application
+- Django-powered backend
+- API and database architecture
+- Payment and payout integration
 
-### 📱 **Apps**
-- **Zelton Livings** — A rental/property management mobile app (Django backend + React Native + Expo frontend).  
+`React Native` `Expo` `Django` `Azure`
 
-### 🧠 **AI Projects**
-- **CrisisConnect** — AI-based micro-skill exchange platform with real-time collaboration and communication.  
-- **BlockHealth Lite** — Blockchain-powered decentralized health record system ensuring data ownership and privacy.  
-- **Ghiblify** — AI model that transforms user images into anime-style illustrations using Hugging Face models.  
+### ACM Dallas — Web platform
 
-### 🤖 **Hardware Integration**
-- **Campus Navigation Robot** — AI-powered autonomous navigation robot that interacts with and guides visitors across the college campus.  
+Contributed to the development of a web presence for the ACM Dallas community.
 
----
+- Modern web architecture
+- Content management integration
+- Responsive frontend experience
 
-## 🚀 What I’m Exploring  
-- Integrating **AI agents with Web3** for decentralized systems.  
-- Experimenting with **LangChain-based domain AIs**.  
-- Building **3D and generative UIs** with React, Three.js & Vite.  
-- Advancing **AI + Robotics** through real-world applications.  
+`Next.js` `Sanity`
 
----
+### RAG Lab — Learning through implementation
 
-## 🏆 Achievements  
-- 🥇 **1st Place**, IISc Logo Design Competition (700+ participants) – ₹20,000 Prize  
-- 💼 **₹2 Lakh+ Freelance Earnings** by 5th Semester (Web & App Development)  
-- 🎤 **Hosted 2 Technical Events** in Tensor Club (as **Main Speaker** & **Technical Organizer**)  
-- 🧩 **Vice President**, Tensor Club – Leading AI, Web & Technical Initiatives  
+Building Retrieval-Augmented Generation systems from scratch, with an emphasis on understanding each component rather than treating frameworks as black boxes.
+
+- Document ingestion and parsing
+- Chunking and embedding
+- Vector retrieval
+- LLM integration
+- Retrieval and response evaluation
+
+`Python` `LangChain` `Groq` `Vector Search`
 
 ---
 
-## 📫 Connect With Me  
-- 📧 **Email:** [yushaoffline@gmail.com](mailto:yushaoffline@gmail.com)  
-- 💼 **LinkedIn:** [linkedin.com/in/md-yusha0001](https://linkedin.com/in/md-yusha0001)  
-- 🧑‍💻 **GitHub:** [md-Yusha](https://github.com/md-Yusha)  
+## 03 / My technical toolkit
+
+| Area | Technologies |
+|---|---|
+| Languages | Python, C, C++, Java, JavaScript, TypeScript, SQL, Go |
+| AI / ML | Scikit-learn, Pandas, NumPy, Computer Vision, LangChain |
+| AI Systems | RAG, LangGraph, LLM APIs, AI Agents |
+| Frontend | React, Next.js, Vite, Tailwind CSS |
+| Backend | Django, FastAPI, Express.js |
+| Mobile | React Native, Expo |
+| Databases | PostgreSQL, MongoDB, SQLite, Firebase |
+| Infrastructure | Linux, Nginx, Gunicorn, Azure, Git |
 
 ---
 
-<h3 align="center">⚡ “In a world run by AI, I want to be the one who builds it.” ⚡</h3>
+## 04 / Beyond the code
 
-## GitHub Stats:
+**President — Tensor Club, MVJCE**
 
-![](https://github-readme-stats.shion.dev/api?username=md-Yusha&theme=onedark&hide_border=true&include_all_commits=true&count_private=false)</br>
-![](https://streak-stats.demolab.com/?user=md-Yusha&theme=onedark&hide_border=true)</br>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=md-Yusha&theme=onedark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)</br>
+Leading a student technical community focused on practical AI/ML learning, collaborative development, and technical events.
 
-## Contribution Graph
-![](https://github-readme-activity-graph.vercel.app/graph?username=md-Yusha&theme=gruvbox)
+- Organizing technical workshops and hands-on sessions.
+- Mentoring students exploring AI and software development.
+- Encouraging project-based learning and hackathon participation.
+
+I believe the best way to learn technology is to build something with it — and understand why it works.
+
+---
+
+## 05 / Currently exploring
+
+`01` Building practical RAG systems and understanding retrieval evaluation.
+
+`02` Multi-agent architectures and agentic workflows.
+
+`03` AI-powered developer experiences and intelligent IDEs.
+
+`04` Building scalable applications with integrated AI infrastructure.
+
+---
+
+## 06 / Find me around the internet
+
+[GitHub](https://github.com/md-Yusha) · [LinkedIn](https://linkedin.com/in/md-yusha0001)
+
+---
+
+<sub>Designed around a simple principle: understand the system, build the product, make it useful.</sub>
